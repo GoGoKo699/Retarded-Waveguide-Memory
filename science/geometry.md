@@ -31,7 +31,7 @@ Gauge away the carrier signs and let $`B`$ be the oriented path incidence matrix
 
 This follows by expanding each distance in the derivative as a sum of adjacent gaps and using $`\sum_i (Bu)_i=0`$. For completeness, the Hermitian part of the delay kernel on the imaginary axis is the positive semidefinite cosine Gram matrix. A nonzero imaginary pole would therefore force both traveling-wave amplitude sums to vanish. The equation at the leftmost emitter with nonzero amplitude then gives $`i\omega a_j=0`$, excluding that pole. In the open right half-plane, the Hermitian part of the kernel is positive semidefinite by the Schur product of the cosine Gram matrix and the positive semidefinite exponential distance kernel. The retarded finite-delay characteristic matrix has only finitely many poles in a fixed strip adjoining the imaginary axis, since its delay term is bounded there and $`sI`$ dominates at large $`|s|`$. Thus the zero residue determines the long-time limit.
 
-For $`T=\operatorname{diag}(\tau_j)`$ and $`L=BT^{-1}B^\dagger`$, the residue is
+For $`T=\mathrm{diag}(\tau_j)`$ and $`L=BT^{-1}B^\dagger`$, the residue is
 
 ```math
 A=B(B^\dagger B+\gamma T)^{-1}B^\dagger

@@ -43,7 +43,7 @@ $`\|F(z)-F(0)\|_2\le(4+2g)|z|\le g`$.
 In this disk $`\|F(z)^{-1}\|_2\le1/g`$, and $`\|K(q)/q\|_2\le8`$ by the row and column sum bounds. Consequently $`M(z)^{-1}=F(z)^{-1}K(q)/(zq)`$ for $`0<|z|\le r`$, and
 ```math
 \|M(z)^{-1}\|_2\le\frac8{g|z|},\qquad
-\operatorname{Res}_{z=0} M(z)^{-1}=(L+2g I)^{-1}L=A .
+\mathrm{Res}_{z=0} M(z)^{-1}=(L+2g I)^{-1}L=A .
 \tag{3}
 ```
 

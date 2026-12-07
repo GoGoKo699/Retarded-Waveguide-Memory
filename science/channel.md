@@ -21,7 +21,7 @@ The Laplace transform of the atomic propagator is the inverse of
 M(s)=sI+\frac{\gamma}{2}[e^{-s\tau |i-j|}]_{i,j=1}^N.
 ```
 
-If $`\operatorname{Re}s>0`$, the Hermitian part of the exponential-distance matrix is positive semidefinite. It is the Schur product of the real exponential-distance covariance matrix with the cosine Gram matrix. Hence $`\operatorname{Re}M(s)`$ is positive definite.
+If $`\mathrm{Re}\,s>0`$, the Hermitian part of the exponential-distance matrix is positive semidefinite. It is the Schur product of the real exponential-distance covariance matrix with the cosine Gram matrix. Hence $`\mathrm{Re}\,M(s)`$ is positive definite.
 
 At $`s=i\omega`$, the Hermitian part of the delay matrix is the Gram matrix of the sine and cosine vectors. A null vector of $`M(i\omega)`$ must make both traveling-wave sums vanish. Take its leftmost nonzero coordinate. From that row to the right, every term of the exponential matrix has the same direction of phase and the sum is zero by one of the traveling-wave identities. The equation on this row then requires $`i\omega`$ times the nonzero coordinate to vanish. This excludes every nonzero imaginary pole.
 
@@ -46,7 +46,7 @@ Let $`U(t)`$ be the atomic propagator and $`|g\rangle`$ the all-ground state. Si
 
 ```math
 \mathcal N_t(\rho)=U(t)\rho U(t)^\dagger+
-|g\rangle\!\langle g|\,\operatorname{tr}[(I-U(t)^\dagger U(t))\rho].
+|g\rangle\!\langle g|\,\mathrm{tr}[(I-U(t)^\dagger U(t))\rho].
 ```
 
 The survivor amplitude carries the field vacuum. The ground-state component carries a field excitation and therefore has no coherence with the atomic survivor after tracing out the field. Singular-value bases of $`U(t)`$ give a generalized erasure channel with one orthogonal flag and mode-dependent powers. Its complement has the reciprocal mode powers $`1-\eta_j`$. At long hold $`U(t)\to A`$, and $`A`$ is the path Laplacian filtered by the resolvent $`L(L+aI)^{-1}`$ with $`L=BB^\top`$. The path cosine basis diagonalizes both matrices. The eigenvalues of $`L`$ are $`\ell_j=2-2\cos(j\pi/N)`$ for $`0\le j<N`$, so the powers are

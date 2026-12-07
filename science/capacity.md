@@ -48,7 +48,7 @@ V\lvert j\rangle=
 +\sqrt{1-\eta_j}\lvert e\rangle_B\lvert j\rangle_E.
 ```
 
-A surviving atomic excitation requires the field to be in vacuum. On the erased branch the field states have Gram matrix $`\operatorname{diag}(1-\eta_j)`$ by conservation of inner products. The complementary channel interchanges $`\eta_j`$ and $`1-\eta_j`$. This is the single-survival-Kraus generalized erasure channel studied by Filippov. His results on composition, degradability, and antidegradability apply to this representation. [Filippov, J. Phys. A 54, 255301 (2021)](https://doi.org/10.1088/1751-8121/abfd61)
+A surviving atomic excitation requires the field to be in vacuum. On the erased branch the field states have Gram matrix $`\mathrm{diag}(1-\eta_j)`$ by conservation of inner products. The complementary channel interchanges $`\eta_j`$ and $`1-\eta_j`$. This is the single-survival-Kraus generalized erasure channel studied by Filippov. His results on composition, degradability, and antidegradability apply to this representation. [Filippov, J. Phys. A 54, 255301 (2021)](https://doi.org/10.1088/1751-8121/abfd61)
 
 A receiver filter transmits mode $`j`$ with amplitude $`\sqrt{t_j}`$ and sends its failure to the erasure flag. It preserves coherence within its successful branch and sends a preexisting flag to the same flag. Its composition with the memory changes $`\eta_j`$ to $`t_j\eta_j`$. A memory with all $`\eta_j\ge 1/2`$ is degradable because $`t_j=(1-\eta_j)/\eta_j`$ gives the complement. If all $`\eta_j\le 1/2`$, the complement can be filtered to simulate the receiver and the memory is antidegradable.
 
