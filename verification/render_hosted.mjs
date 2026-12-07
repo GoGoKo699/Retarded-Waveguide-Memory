@@ -41,12 +41,16 @@ try {
         const captures=hosts.map(host => {
           const math=host.querySelector('math');
           const bounds=host.getBoundingClientRect();
-          const mathBounds=math?.getBoundingClientRect();
-          const contentWidth=article.clientWidth - 16;
+          const boxes = [...(math?.querySelectorAll('mi,mo,mn,mtext,ms') ?? [])]
+            .map(node => node.getBoundingClientRect()).filter(rect => rect.width && rect.height);
+          const mathWidth = boxes.length ? Math.max(...boxes.map(rect => rect.right)) -
+            Math.min(...boxes.map(rect => rect.left)) : 0;
+          const mathHeight = boxes.length ? Math.max(...boxes.map(rect => rect.bottom)) -
+            Math.min(...boxes.map(rect => rect.top)) : 0;
           return {mathml:math?.outerHTML ?? null, width:bounds.width,
             left:bounds.left-articleRect.left, right:articleRect.right-bounds.right,
-            layoutIssue:mathBounds && math.getAttribute('display')==='block' &&
-              (mathBounds.width>contentWidth || mathBounds.height>Math.max(200,3*mathBounds.width))};
+            mathWidth, mathHeight, layoutIssue:math?.getAttribute('display')==='block' &&
+              (!boxes.length || mathWidth>article.clientWidth+4 || mathHeight>Math.max(200,3*mathWidth))};
         });
         return {captured:captureCount(captures), viewportWidth:innerWidth, width:article.clientWidth,
           articleOverflow:article.scrollWidth>article.clientWidth+3, captures,
