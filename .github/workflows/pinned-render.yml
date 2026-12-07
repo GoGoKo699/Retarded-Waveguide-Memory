@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
-      CHECKED_REVISION: bf947718ccf4c0a23500534dd0da173b67d82fc6
+      CHECKED_REVISION: b1794e22f9624e3703586744055654d40dfead6f
     steps:
       - name: Read the checked public source
         run: |

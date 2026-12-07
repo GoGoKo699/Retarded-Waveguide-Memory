@@ -41,8 +41,12 @@ try {
         const captures=hosts.map(host => {
           const math=host.querySelector('math');
           const bounds=host.getBoundingClientRect();
+          const mathBounds=math?.getBoundingClientRect();
+          const contentWidth=article.clientWidth - 16;
           return {mathml:math?.outerHTML ?? null, width:bounds.width,
-            left:bounds.left-articleRect.left, right:articleRect.right-bounds.right};
+            left:bounds.left-articleRect.left, right:articleRect.right-bounds.right,
+            layoutIssue:mathBounds && math.getAttribute('display')==='block' &&
+              (mathBounds.width>contentWidth || mathBounds.height>Math.max(200,3*mathBounds.width))};
         });
         return {captured:captureCount(captures), viewportWidth:innerWidth, width:article.clientWidth,
           articleOverflow:article.scrollWidth>article.clientWidth+3, captures,
@@ -51,10 +55,10 @@ try {
       });
       if(observed.viewportWidth!==viewport.width || observed.captured!==expected ||
          observed.errors?.length || observed.articleOverflow ||
-         observed.captures?.some(x=>x.left < -3 || x.right < -3))
+         observed.captures?.some(x=>x.left < -3 || x.right < -3 || x.layoutIssue))
         report.errors.push({path,viewport,expected,captured:observed.captured,
           details:observed.errors,articleOverflow:observed.articleOverflow,
-          mathOverflow:observed.captures?.filter(x=>x.left < -3 || x.right < -3).length});
+          mathOverflow:observed.captures?.filter(x=>x.left < -3 || x.right < -3 || x.layoutIssue).length});
       const image=path.replaceAll('/','-')+'-'+viewport.width+'.png';
       await page.screenshot({path:'review/'+image,fullPage:true,timeout:30000});
       report.pages.push({path,url,viewport,expected,image,...observed});
