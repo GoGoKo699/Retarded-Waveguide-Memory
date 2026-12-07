@@ -20,7 +20,7 @@ jobs:
       - name: Capture the hosted Markdown at both widths
         run: |
           npm install --no-audit --no-fund --no-save playwright@1.56.1
-          npx playwright install --with-deps chromium
+          npx playwright install chromium --only-shell
           node render_hosted.mjs
       - name: Preserve rendering observations
         if: always()
