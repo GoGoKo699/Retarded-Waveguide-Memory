@@ -1,0 +1,31 @@
+name: Verify pinned GitHub render
+on:
+  push:
+    branches: [merlin/render-retarded-waveguide-memory]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      CHECKED_REVISION: bf947718ccf4c0a23500534dd0da173b67d82fc6
+    steps:
+      - name: Read the checked public source
+        run: |
+          git clone --filter=blob:none "https://github.com/$GITHUB_REPOSITORY.git" checked
+          git -C checked checkout --detach "$CHECKED_REVISION"
+          test "$(git -C checked rev-parse HEAD)" = "$CHECKED_REVISION"
+          git -C checked show "$GITHUB_SHA:verification/render_hosted.mjs" > render_hosted.mjs
+      - name: Capture the hosted Markdown at both widths
+        run: |
+          npm install --no-audit --no-fund --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node render_hosted.mjs
+      - name: Preserve rendering observations
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pinned-render-review
+          path: review/
+          retention-days: 7
