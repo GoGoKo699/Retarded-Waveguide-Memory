@@ -1,0 +1,20 @@
+# Retarded Waveguide Memory
+
+> Long-time atomic loading and readout of a retarded, passive bidirectional waveguide array produces a generalized erasure channel. The quadratic band edge gives a sharp log-log correction to the unassisted memory capacity.
+
+## Start
+
+- [Project summary](README.md): question, principal rate law, and top-mode storage procedure.
+- [Science map](science/README.md): exact model, theorem and extension routes.
+- [Learning route](learning/README.md): 30 milestones and a bridge from Watrous's capacity chapter.
+- [Reproduction](verification/README.md): commands and interpretation of finite numerical checks.
+
+## Technical routes
+
+- [Delay channel](science/channel.md): one-excitation physical access, retarded propagator, proof of the long-time residue, and erasure isometry.
+- [Capacity](science/capacity.md): finite positivity threshold, arbitrary block-code converse, eventual single-letter formula, band-edge expansion and achieving codes.
+- [Finite time](science/finite-time.md): finite-hold and common phase mismatch bounds.
+- [Weighted geometry](science/geometry.md): varying gap lengths and the associated path spectrum.
+- [Related work](references/RELATED_WORK.md): connections to bound-state physics and generalized erasure capacity.
+
+The power transmissivity is the square of the atomic survivor amplitude. A memory use starts with one atomic excitation and a fresh vacuum field. It ends with atomic readout alone, with the all-ground output counted. The long-time limit is taken at fixed emitter count before the stated large-array asymptotics. Rates are qubits per use.
