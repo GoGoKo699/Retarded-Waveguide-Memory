@@ -21,7 +21,6 @@ C&=1+(YV+(2egN+1)/Y)/\pi.
 For every $`u\ge0`$,
 ```math
 \|U_\phi(u)-A\|_2\le C e^{-\delta u}+gN(N-1)|\phi|u .
-\tag{1}
 ```
 Here $`\|\cdot\|_2`$ is the operator norm. At fixed $`g>0`$, $`\delta^{-1}=O_g(N^6)`$ and $`C=O_g(N^7)`$. For $`0<\epsilon\le1`$, one sufficient choice is
 ```math
@@ -36,7 +35,6 @@ Write $`M=M_0`$. Let $`L`$ be the path Laplacian and $`P_{\rm end}`$ project ont
 ```math
 F(z):=\frac{K(q)M(z)}{zq}
 =L+2(\cosh z-1)I+2g\frac{\sinh z}{z}I+(1-e^{-z})P_{\rm end}.
-\tag{2}
 ```
 The right side is entire and $`F(0)=L+2gI\succeq2gI`$. For $`|z|\le r`$, the series for the three scalar differences show
 $`\|F(z)-F(0)\|_2\le(4+2g)|z|\le g`$.
@@ -44,7 +42,6 @@ In this disk $`\|F(z)^{-1}\|_2\le1/g`$, and $`\|K(q)/q\|_2\le8`$ by the row and 
 ```math
 \|M(z)^{-1}\|_2\le\frac8{g|z|},\qquad
 \mathrm{Res}_{z=0} M(z)^{-1}=(L+2g I)^{-1}L=A .
-\tag{3}
 ```
 
 For real $`y\ne0`$, take $`\|v\|_2=1`$, $`w=M(iy)v`$, and $`\rho=\|w\|_2`$. Since the Hermitian part of $`T(e^{-iy})`$ is the cosine Gram matrix of the two traveling waves,
@@ -53,7 +50,7 @@ For real $`y\ne0`$, take $`\|v\|_2=1`$, $`w=M(iy)v`$, and $`\rho=\|w\|_2`$. Sinc
 \left|\sum_j e^{-iyj}v_j\right|
 \le\sqrt{2\rho/g}.
 ```
-The first and last rows of $`M(iy)v=w`$ therefore give $`\max(|v_1|,|v_N|)\le(\rho+\sqrt{2g\rho})/|y|`$. Equation (2) yields $`F(iy)v=f`$, where $`\|f\|_2\le4\rho/|y|`$. The interior diagonal of $`F(iy)`$ is the real number $`h=2\cos y+2g\sin(y)/y`$, the off-diagonals are $`-1`$, and its endpoint diagonal is $`h-q`$.
+The first and last rows of $`M(iy)v=w`$ therefore give $`\max(|v_1|,|v_N|)\le(\rho+\sqrt{2g\rho})/|y|`$. The tridiagonal identity yields $`F(iy)v=f`$, where $`\|f\|_2\le4\rho/|y|`$. The interior diagonal of $`F(iy)`$ is the real number $`h=2\cos y+2g\sin(y)/y`$, the off-diagonals are $`-1`$, and its endpoint diagonal is $`h-q`$.
 
 If $`|h|\le2`$, set $`v_0=qv_1`$ and run the recurrence $`v_{j+1}=h v_j-v_{j-1}-f_j`$. The homogeneous polynomials are the Chebyshev polynomials of the second kind, with modulus at most $`k+1`$ at $`h/2\in[-1,1]`$. Each coordinate satisfies $`|v_j|\le 2N|v_1|+N^{3/2}\|f\|_2`$. Hence $`\|v\|_2\le2N^{3/2}|v_1|+N^2\|f\|_2`$.
 
@@ -63,9 +60,9 @@ If $`|h|\ge2`$, use the interior Dirichlet problem with endpoints $`v_1,v_N`$. F
 ```
 If $`\rho\le1`$, the preceding estimates yield $`1\le D\sqrt\rho/|y|`$. Thus for $`|y|\ge r/2`$, $`s_{\min}(M(iy))\ge m_*`$.
 
-For $`-1/N\le \Re z\le0`$, $`\|M'(z)\|_2\le b`$ by row and column sums. For $`-\delta\le x\le0`$ and $`|y|\ge r/2`$, this gives $`s_{\min}(M(x+iy))\ge m_* /2`$. For smaller $`|y|`$, Eq. (3) applies. For $`\Re z>0`$, the Hermitian part of $`T(e^{-z})`$ is a positive definite average of two diagonal unitary conjugates of $`[e^{-\Re z|j-k|}]`$, a positive definite Toeplitz covariance matrix. Consequently $`M^{-1}`$ has no other poles on or to the right of $`\Re z=-\delta`$.
+For $`-1/N\le \Re z\le0`$, $`\|M'(z)\|_2\le b`$ by row and column sums. For $`-\delta\le x\le0`$ and $`|y|\ge r/2`$, this gives $`s_{\min}(M(x+iy))\ge m_* /2`$. For smaller $`|y|`$, the disk resolvent bound applies. For $`\Re z>0`$, the Hermitian part of $`T(e^{-z})`$ is a positive definite average of two diagonal unitary conjugates of $`[e^{-\Re z|j-k|}]`$, a positive definite Toeplitz covariance matrix. Consequently $`M^{-1}`$ has no other poles on or to the right of $`\Re z=-\delta`$.
 
-Subtract $`I/(z+1)`$ from $`M(z)^{-1}`$ and shift the inverse Laplace contour to $`\Re z=-\delta`$. Its pole at zero has residue $`A`$. On the shifted line the norm of the subtracted integrand is bounded by $`V`$ for $`|\Im z|\le Y`$. Further out, $`\|gT(e^{-z})\|_2\le egN`$, so the Neumann series about $`zI`$ bounds $`\|M(z)^{-1}-I/z\|_2\le2egN/|z|^2`$. Also $`\|I/z-I/(z+1)\|_2\le1/|\Im z|^2`$. The subtracted resolvent decays as $`O(|\Im z|^{-2})`$ uniformly throughout the contour deformation. The resulting vertical integral and the added $`Ie^{-u}`$ prove the commensurate part of Eq. (1).
+Subtract $`I/(z+1)`$ from $`M(z)^{-1}`$ and shift the inverse Laplace contour to $`\Re z=-\delta`$. Its pole at zero has residue $`A`$. On the shifted line the norm of the subtracted integrand is bounded by $`V`$ for $`|\Im z|\le Y`$. Further out, $`\|gT(e^{-z})\|_2\le egN`$, so the Neumann series about $`zI`$ bounds $`\|M(z)^{-1}-I/z\|_2\le2egN/|z|^2`$. Also $`\|I/z-I/(z+1)\|_2\le1/|\Im z|^2`$. The subtracted resolvent decays as $`O(|\Im z|^{-2})`$ uniformly throughout the contour deformation. The resulting vertical integral and the added $`Ie^{-u}`$ prove the commensurate finite-hold bound.
 
 ## Common phase error and coding rate
 

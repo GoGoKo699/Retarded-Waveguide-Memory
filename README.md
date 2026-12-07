@@ -6,7 +6,7 @@ For $`N`$ equally spaced emitters at integer half-wavelength spacing, define $`a
 
 ```math
 \eta_j=\left(\frac{\ell_j}{\ell_j+a}\right)^2,\qquad
-\ell_j=2-2\cos(j\pi/N),\qquad 0\le j<N.
+\ell_j=2-2\cos(j\pi/N),\qquad 0\le j\le N-1.
 ```
 
 For fixed $`0<a<4(\sqrt2-1)`$, the unassisted quantum capacity per array use is

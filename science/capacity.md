@@ -5,7 +5,7 @@ Each use starts with exactly one atomic excitation distributed over $`N`$ sites 
 The atomic survival amplitudes in the normal-mode basis are $`\ell_j/(\ell_j+a)`$, where $`a=\gamma\tau`$, $`\gamma`$ is the single-emitter population decay rate, $`\tau`$ is the adjacent-emitter propagation time, and
 
 ```math
-\ell_j=2-2\cos(\pi j/N),\qquad 0\le j<N.
+\ell_j=2-2\cos(\pi j/N),\qquad 0\le j\le N-1.
 ```
 
 Write $`\eta_j=[\ell_j/(\ell_j+a)]^2`$ for the corresponding survival probabilities, $`Q_N(a)`$ for capacity in qubits per use, and $`\mathcal Q_N(a)=(\ln 2)Q_N(a)`$ for capacity in nats per use. See the [atomic channel](channel.md) for the delay model and the survival powers. The derivation below takes $`a>0`$.
