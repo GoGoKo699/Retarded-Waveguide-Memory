@@ -137,6 +137,8 @@ e=e^{-\theta_N/c}\frac{N}{\sqrt{\ln N}}
 
 Since $`\bar c\to c`$, the constant $`-c`$ arising from the left-hand side cancels against $`\bar c`$ in $`W_N`$. The integral is $`\tfrac12\sqrt{\pi c/d}`$, giving the claimed expansion. The same normalization gives the stated half-Gaussian limit for the optimizing distribution.
 
+For a weak known common carrier mismatch, the [metastable-memory theorem](metastable-memory.md) uses the same receiver-attenuation comparison and weighted entropy calculation with a time-dependent survival spectrum. Its ordered weak-mismatch limit differs from the commensurate stationary limit here.
+
 ## Crossover to instantaneous propagation
 
 Suppose $`a=a_N>0`$ with $`a_N\ln N\to\alpha\in[0,\infty)`$. Then the capacity in nats obeys

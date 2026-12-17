@@ -44,4 +44,10 @@ The best mode alone has a one-dimensional input space. The size of the neighborh
 
 The late-time theorem takes the hold to infinity at fixed array size, then studies the capacity for large arrays. [Finite-time analysis](../science/finite-time.md) addresses how closely an actual hold can approximate the limiting channel. [Gap geometry](../science/geometry.md) gives the weighted operator that replaces the uniform path when the commensurate gaps vary.
 
+## A metastable hold is a different channel
+
+At weak but known common mismatch, a readout unitary on the atoms removes the first-order modal phase. The limiting survival powers at scaled hold $`s=\phi^2 t/\tau`$ become $`\eta_j e^{-2\kappa_j s}`$. The same flagged entropy reduction applies to those powers. The upper-bound channel again raises weak powers to one half, so all block codes remain covered even when some modes survive better than others.
+
+At $`s_N=\sigma N^{1+\beta}`$, $`0\le\beta\lt2`$, the quadratic top-mode leakage narrows the usable band to order $`N^{1-\beta/2}/\sqrt{\ln N}`$. This changes the leading capacity coefficient as well as the additive constant. The [metastable theorem](../science/metastable-memory.md) first controls convergence of the channel at fixed array size using finite-dimensional diamond-norm capacity continuity, then evaluates the large-array rate. It does not exchange those limits.
+
 Continue with the [milestone map](milestones.md) or the [reproduction guide](../verification/README.md).
