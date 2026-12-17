@@ -94,7 +94,7 @@ For diagonal input probabilities $`q_j`$, put $`c_j=2\tilde\eta_j-1=\max(0,f(\el
 \mathcal Q_N \le \theta+O(1)+\sum_{j:c_j>0}c_j e^{-1-\theta/c_j}.
 ```
 
-Set $`\theta=cn-k n^{1/3}`$, where $`k<3(g c^2 D^2)^{1/3}/2^{2/3}`$. With $`x_j=4w_s-\ell_j`$, any fixed $`b<g/c`$ satisfies
+Set $`\theta=cn-k n^{1/3}`$, where $`k<3(g c^2 D^2)^{1/3}/2^{2/3}`$. With $`x_j=4w_s-\ell_j`$, any fixed $`b\lt g/c`$ satisfies
 
 ```math
 \theta(1/c_j-1/c)\ge b n x_j
@@ -106,7 +106,7 @@ for sufficiently small $`x_j\le x_0`$ and sufficiently large $`N`$. This uses $`
 N e^{-bnx_0}+\int_0^{x_0}bn e^{-bnx}\mathbb E F_N(x)\,dx.
 ```
 
-For any $`D'<D`$, absorb $`x^{-1/2}`$ into a constant times $`e^{(D-D')/\sqrt x}`$. The integral is then at most a constant times $`Nn e^{-J(b,D')n^{1/3}}`$, where
+For any $`D'\lt D`$, absorb $`x^{-1/2}`$ into a constant times $`e^{(D-D')/\sqrt x}`$. The integral is then at most a constant times $`Nn e^{-J(b,D')n^{1/3}}`$, where
 
 ```math
 J(b,D')=\inf_{t>0}\left(bt+\frac{D'}{\sqrt t}\right).

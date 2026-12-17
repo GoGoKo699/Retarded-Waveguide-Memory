@@ -14,7 +14,8 @@
 - [Delay channel](science/channel.md): one-excitation physical access, retarded propagator, proof of the long-time residue, and erasure isometry.
 - [Capacity](science/capacity.md): finite positivity threshold, arbitrary block-code converse, eventual single-letter formula, band-edge expansion and achieving codes.
 - [Finite time](science/finite-time.md): finite-hold and common phase mismatch bounds.
+- [Metastable memory](science/metastable-memory.md): exact weak-common-mismatch poles and residues, known readout phase compensation, time-dependent survival, ordered-limit capacity–lifetime hierarchy.
 - [Weighted geometry](science/geometry.md): varying gap lengths and the associated path spectrum.
 - [Related work](references/RELATED_WORK.md): connections to bound-state physics and generalized erasure capacity.
 
-The power transmissivity is the square of the atomic survivor amplitude. A memory use starts with one atomic excitation and a fresh vacuum field. It ends with atomic readout alone, with the all-ground output counted. The long-time limit is taken at fixed emitter count before the stated large-array asymptotics. Rates are qubits per use.
+The power transmissivity is the square of the atomic survivor amplitude. A memory use starts with one atomic excitation and a fresh vacuum field. It ends with atomic readout alone, with the all-ground output counted. The stationary long-time limit is taken at fixed emitter count. For the metastable theorem, the weak known mismatch tends to zero at fixed array and scaled hold, then array size grows. Neither theorem is a uniform joint-limit guarantee. Rates in the README are qubits per use; the capacity proofs use nats and specify the conversion.

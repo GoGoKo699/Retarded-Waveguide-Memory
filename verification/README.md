@@ -34,3 +34,14 @@ python verification/check_random_gaps.py
 ```
 
 This checks the finite Loewner-order comparison, the Robin-to-Dirichlet run bound, and the disjoint Dirichlet trial counts on 393 binary gap arrays. The [geometry proof](../science/geometry.md) establishes the almost-sure rate expansion.
+
+## Metastable poles and capacity
+
+```bash
+python verification/check_metastable_poles.py
+python verification/check_metastable_capacity.py
+```
+
+The pole check uses 65-digit arithmetic for both the original and tridiagonally transformed nonlinear characteristic matrices. It checks all nonuniform modes at array sizes 2, 3, 5 and 8, three positive delays and two small common mismatches. In the reference run, the largest relative error in the quadratic pole width was below 2e-9 and the largest original characteristic determinant residual below 2e-71. It also checks the first-order coherent frequency and the convergence of each atomic residue.
+
+The capacity check independently optimizes the weighted entropy using the exact limiting survival powers at fixed delay 0.8 and scaled-hold coefficient 0.4, for lifetime exponents 0, 0.4 and 1. All rates are in nats per use. It prints the positive-mode count, optimized weighted entropy, asymptotic expression and difference for sizes from 1,000 through 1,000,000. At the largest size the three differences in the reference run were about 0.003804, -0.002331 and -0.004289 nats. They need not decrease monotonically. The finite tests corroborate, but do not establish, the analytic pole and regularized-capacity theorems in [metastable-memory.md](../science/metastable-memory.md); the rate calculation concerns the ordered limiting channels, not a simultaneous finite mismatch and large array.

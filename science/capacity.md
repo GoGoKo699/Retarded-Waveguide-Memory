@@ -12,7 +12,7 @@ Write $`\eta_j=[\ell_j/(\ell_j+a)]^2`$ for the corresponding survival probabilit
 
 ## Main result
 
-Let $`a_*=4(\sqrt 2-1)`$. For every fixed $`0<a<a_*`$, put
+Let $`a_*=4(\sqrt 2-1)`$. For every fixed $`0\lt a\lt a_*`$, put
 
 ```math
 c=2\left(\frac{4}{4+a}\right)^2-1,\qquad
@@ -78,13 +78,13 @@ where $`\phi(x)=(1-x)\ln(1-x)-x\ln x`$, with $`0\ln 0=0`$. The function $`\phi`$
 
 ## Coding construction
 
-For a direct construction at fixed $`a<a_*`$, choose the $`m=\lfloor N/\sqrt{\ln N}\rfloor`$ modes with largest $`\eta_j`$. Prepare and coherently extract this subspace in the path normal-mode basis. Attenuate each successful mode to the weakest survival probability $`\eta_{\min}`$ of those $`m`$ modes. The resulting channel is the standard $`m`$-dimensional quantum erasure channel with erasure probability $`1-\eta_{\min}`$. Its capacity-achieving block codes give an all-use rate $`(2\eta_{\min}-1)\ln m`$ in nats for sufficiently large $`N`$. The quadratic variation of $`\eta_j`$ at the upper edge gives $`2\eta_{\min}-1=c-O(1/\ln N)`$. Therefore this construction attains $`c(\ln N-\tfrac12\ln\ln N)-O(1)`$ per initialized use. [Bennett, DiVincenzo, and Smolin, Phys. Rev. Lett. 78, 3217 (1997)](https://doi.org/10.1103/PhysRevLett.78.3217)
+For a direct construction at fixed $`a\lt a_*`$, choose the $`m=\lfloor N/\sqrt{\ln N}\rfloor`$ modes with largest $`\eta_j`$. Prepare and coherently extract this subspace in the path normal-mode basis. Attenuate each successful mode to the weakest survival probability $`\eta_{\min}`$ of those $`m`$ modes. The resulting channel is the standard $`m`$-dimensional quantum erasure channel with erasure probability $`1-\eta_{\min}`$. Its capacity-achieving block codes give an all-use rate $`(2\eta_{\min}-1)\ln m`$ in nats for sufficiently large $`N`$. The quadratic variation of $`\eta_j`$ at the upper edge gives $`2\eta_{\min}-1=c-O(1/\ln N)`$. Therefore this construction attains $`c(\ln N-\tfrac12\ln\ln N)-O(1)`$ per initialized use. [Bennett, DiVincenzo, and Smolin, Phys. Rev. Lett. 78, 3217 (1997)](https://doi.org/10.1103/PhysRevLett.78.3217)
 
 To attain the sharp constant, use the probability distribution maximizing $`W`$, derived below. Its support lies in the subspace with original $`\eta_j>1/2`$. Coherent-information coding with that diagonal input gives the sharpened rate using the original atom-only channel. Each constituent channel use in either code consumes a freshly initialized array with one excitation and a fresh waveguide vacuum. Erasure flags enter the decoder for their original uses.
 
 ## Eventual exact single-letter formula
 
-For fixed $`0<a<a_*`$ and all sufficiently large $`N`$, the physical capacity equals $`\max_p I(p)`$ of the lifted channel. Let $`p`$ maximize the lifted objective and set $`\bar c=\sum_jp_jc_j`$. Derivatives of $`R`$ are uniformly bounded in $`N`$ at such a point. Using the displayed formula as an extension off the simplex gives $`\partial_jR=\phi(u_j)-u_j\phi'(q)`$, which is bounded because $`q\in[1/2,(4/(4+a))^2]`$.
+For fixed $`0\lt a\lt a_*`$ and all sufficiently large $`N`$, the physical capacity equals $`\max_p I(p)`$ of the lifted channel. Let $`p`$ maximize the lifted objective and set $`\bar c=\sum_jp_jc_j`$. Derivatives of $`R`$ are uniformly bounded in $`N`$ at such a point. Using the displayed formula as an extension off the simplex gives $`\partial_jR=\phi(u_j)-u_j\phi'(q)`$, which is bounded because $`q\in[1/2,(4/(4+a))^2]`$.
 
 Any coordinate with $`c_j>0`$ has positive probability at the maximizer. Moving a small mass into an empty such coordinate raises $`W`$ by order $`p_j\ln(1/p_j)`$, while the other terms change by $`O(p_j)`$. The derivatives over the positive-probability coordinates must equal one simplex multiplier $`\lambda`$. Averaging them against $`p`$ gives
 
@@ -122,7 +122,7 @@ c_{N-r}&=c-d(r/N)^2+O((r/N)^4).
 \end{aligned}
 ```
 
-The gap $`c-c_{N-r}`$ is at least a positive $`a`$-dependent constant times $`(r/N)^2`$ over the full band. This follows from the positive quadratic edge coefficient, continuity away from the edge, and strict inequality $`c_j<c`$ there. For positive $`c_{N-r}`$ it also gives
+The gap $`c-c_{N-r}`$ is at least a positive $`a`$-dependent constant times $`(r/N)^2`$ over the full band. This follows from the positive quadratic edge coefficient, continuity away from the edge, and strict inequality $`c_j\lt c`$ there. For positive $`c_{N-r}`$ it also gives
 
 ```math
 \frac{1}{c_{N-r}}-\frac{1}{c}\ge\frac{c-c_{N-r}}{c^2}.
@@ -136,6 +136,8 @@ e=e^{-\theta_N/c}\frac{N}{\sqrt{\ln N}}
 ```
 
 Since $`\bar c\to c`$, the constant $`-c`$ arising from the left-hand side cancels against $`\bar c`$ in $`W_N`$. The integral is $`\tfrac12\sqrt{\pi c/d}`$, giving the claimed expansion. The same normalization gives the stated half-Gaussian limit for the optimizing distribution.
+
+For a weak known common carrier mismatch, the [metastable-memory theorem](metastable-memory.md) uses the same receiver-attenuation comparison and weighted entropy calculation with a time-dependent survival spectrum. Its ordered weak-mismatch limit differs from the commensurate stationary limit here.
 
 ## Crossover to instantaneous propagation
 

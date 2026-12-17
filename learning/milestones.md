@@ -174,14 +174,14 @@ Use M03, M16, and M25 to trace how individual gaps weight the prefix-sum form. D
 
 Use M06–M07 and M20 to identify the relevant singular values at the readout time. Explain how a bound on the amplitude error constrains power transmissivities and the attainable rates on a chosen band. [Finite-time analysis](../science/finite-time.md)
 
-### M29 · Carrier-phase mismatch
+### M29 · Carrier-phase mismatch and modal leakage
 
 **Question** Why need a small mismatch at finite time and the infinite-time limit be studied separately?
 
-Use M03, M15, and M28 to relate the phase error to the delay propagator. Explain why strict infinite-time trapping can disappear under a common mismatch while useful storage can still occur over a finite hold. [Finite-time analysis](../science/finite-time.md)
+Use M03, M06, M15, and M28 to rescale the delay characteristic equation at small mismatch. Distinguish the first-order rotation, removed by known atomic readout, from the second-order leakage. Explain why the survivor amplitude has a finite limit at $`u=s/\phi^2`$ for each fixed array, and why a fixed nonzero error cannot give an infinite-hold survivor. [Finite-time analysis](../science/finite-time.md) · [Metastable channel](../science/metastable-memory.md)
 
-### M30 · Geometry, access, and recoverable rate
+### M30 · Capacity and lifetime of a mode band
 
 **Question** What determines how much quantum information this memory can actually return?
 
-Combine M13 and M16–M29 to state the access model, the physical origin of the mode spectrum, the coding mechanism, the role of the environment in the converse, and the scope of the capacity expansion. Distinguish dressed excitation persistence, atomic recovery, and positive quantum capacity. [Scientific account](../science/README.md) · [Verification](../verification/README.md)
+Combine M20–M29 to explain how endpoint leakage varies quadratically across the high-mode band. Derive the order $`N^{1-\beta/2}/\sqrt{\ln N}`$ useful band at scaled hold $`s_N=\sigma N^{1+\beta}`$. Use the erasure code and degradable bound to explain the recovered rate, and keep the fixed-size weak-mismatch limit before the large-array limit. Distinguish a single long-lived mode, atomic recovery, and positive quantum capacity; compare the commensurate and random-gap mechanisms. [Metastable capacity](../science/metastable-memory.md) · [Scientific account](../science/README.md) · [Verification](../verification/README.md)

@@ -70,7 +70,7 @@ Let $`J_d`$ have ones at distance $`d`$ off the main diagonal, with $`\|J_d\|_2\
 ```math
 U_\phi(u)-U_0(u)=-g\sum_{d=1}^{N-1}(e^{id\phi}-1)\int_d^u U_0(u-s)J_dU_\phi(s-d)\,ds,
 ```
-where a term is zero if $`u<d`$. Both propagators are contractions because they are compressions of the single-excitation unitary evolution onto the atomic input/output sector. Integrating over the hold then gives
+where a term is zero if $`u\lt d`$. Both propagators are contractions because they are compressions of the single-excitation unitary evolution onto the atomic input/output sector. Integrating over the hold then gives
 ```math
 \|U_\phi(u)-U_0(u)\|_2
 \le2g u\sum_{d=1}^{N-1}d|\phi|
@@ -96,4 +96,4 @@ with a uniform dimension-independent remainder, because $`x\log_2 x`$ is bounded
 
 ## Infinite hold at fixed phase mismatch
 
-If the common residual phase is away from an integer multiple of π, the zero-frequency delay matrix is invertible. For the matrix $`T(q)`$, subtracting $`q`$ times each row from the row below it, starting at the bottom, gives $`\det T(q)=(1-q^2)^{N-1}`$. At zero frequency $`q=e^{i\phi}`$. The two traveling-wave argument in the [channel proof](channel.md#long-time-residue) also excludes nonzero imaginary poles with this shifted phase. Each fixed mismatched array therefore loses its atomic survivor at infinite hold. The finite-time estimate quantifies a window in which useful storage remains.
+If the common residual phase is away from an integer multiple of π, the zero-frequency delay matrix is invertible. For the matrix $`T(q)`$, subtracting $`q`$ times each row from the row below it, starting at the bottom, gives $`\det T(q)=(1-q^2)^{N-1}`$. At zero frequency $`q=e^{i\phi}`$. The two traveling-wave argument in the [channel proof](channel.md#long-time-residue) also excludes nonzero imaginary poles with this shifted phase. Each fixed mismatched array therefore loses its atomic survivor at infinite hold. The finite-time estimate quantifies a window in which useful storage remains. For a distinct limit with a known common mismatch and a scaled hold of order $`1/\phi^2`$, the [metastable channel theorem](metastable-memory.md) computes the modal leakage after removing the acquired phase at atomic readout. Its fixed-array perturbation estimate does not replace the uniform finite-size norm bound above.
