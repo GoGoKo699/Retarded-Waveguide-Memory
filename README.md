@@ -9,7 +9,7 @@ For $`N`$ equally spaced emitters at integer half-wavelength spacing, define $`a
 \ell_j=2-2\cos(j\pi/N),\qquad 0\le j\le N-1.
 ```
 
-For fixed $`0<a<4(\sqrt2-1)`$, the unassisted quantum capacity per array use is
+For fixed $`0\lt a\lt4(\sqrt2-1)`$, the unassisted quantum capacity per array use is
 
 ```math
 Q_N=c(a)\left[\log_2 N-\tfrac12\log_2\ln N\right]+O(1),\qquad

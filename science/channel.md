@@ -49,7 +49,7 @@ Let $`U(t)`$ be the atomic propagator and $`|g\rangle`$ the all-ground state. Si
 |g\rangle\!\langle g|\,\mathrm{tr}[(I-U(t)^\dagger U(t))\rho].
 ```
 
-The survivor amplitude carries the field vacuum. The ground-state component carries a field excitation and therefore has no coherence with the atomic survivor after tracing out the field. Singular-value bases of $`U(t)`$ give a generalized erasure channel with one orthogonal flag and mode-dependent powers. Its complement has the reciprocal mode powers $`1-\eta_j`$. At long hold $`U(t)\to A`$, and $`A`$ is the path Laplacian filtered by the resolvent $`L(L+aI)^{-1}`$ with $`L=BB^\top`$. The path cosine basis diagonalizes both matrices. The eigenvalues of $`L`$ are $`\ell_j=2-2\cos(j\pi/N)`$ for $`0\le j<N`$, so the powers are
+The survivor amplitude carries the field vacuum. The ground-state component carries a field excitation and therefore has no coherence with the atomic survivor after tracing out the field. Singular-value bases of $`U(t)`$ give a generalized erasure channel with one orthogonal flag and mode-dependent powers. Its complement has the reciprocal mode powers $`1-\eta_j`$. At long hold $`U(t)\to A`$, and $`A`$ is the path Laplacian filtered by the resolvent $`L(L+aI)^{-1}`$ with $`L=BB^\top`$. The path cosine basis diagonalizes both matrices. The eigenvalues of $`L`$ are $`\ell_j=2-2\cos(j\pi/N)`$ for $`0\le j\lt N`$, so the powers are
 
 ```math
 \eta_j=\left(\frac{\ell_j}{\ell_j+a}\right)^2 .

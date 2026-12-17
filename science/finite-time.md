@@ -70,7 +70,7 @@ Let $`J_d`$ have ones at distance $`d`$ off the main diagonal, with $`\|J_d\|_2\
 ```math
 U_\phi(u)-U_0(u)=-g\sum_{d=1}^{N-1}(e^{id\phi}-1)\int_d^u U_0(u-s)J_dU_\phi(s-d)\,ds,
 ```
-where a term is zero if $`u<d`$. Both propagators are contractions because they are compressions of the single-excitation unitary evolution onto the atomic input/output sector. Integrating over the hold then gives
+where a term is zero if $`u\lt d`$. Both propagators are contractions because they are compressions of the single-excitation unitary evolution onto the atomic input/output sector. Integrating over the hold then gives
 ```math
 \|U_\phi(u)-U_0(u)\|_2
 \le2g u\sum_{d=1}^{N-1}d|\phi|
